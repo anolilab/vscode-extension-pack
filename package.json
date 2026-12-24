@@ -75,7 +75,7 @@
   },
   "devDependencies": {
     "@vscode/vsce": "4.1.1",
-    "sort-package-json": "^4.2.0"
+    "sort-package-json": "^4.2.1"
   },
   "extensionPack": [
     "aaron-bond.better-comments",
